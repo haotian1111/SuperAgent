@@ -1,0 +1,8 @@
+{
+  "format": "image_paths",
+  "directory": "../data",
+  "image_column": "image",
+  "features": ["image"],
+  "target": "label",
+  "splits": {"train": "train.csv", "test": "test.csv"}
+}

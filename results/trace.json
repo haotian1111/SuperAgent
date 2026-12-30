@@ -1,0 +1,94 @@
+[
+  {
+    "round": 1,
+    "challenger": "tfidf_pairdiff",
+    "accuracy": 0.7092113184828417,
+    "paired": null,
+    "streak": 0,
+    "incumbent_after_round": "gen-01/member-0"
+  },
+  {
+    "round": 2,
+    "challenger": "tfidf_style_pairdiff",
+    "accuracy": 0.7218543046357616,
+    "paired": {
+      "fixed": 115,
+      "lost": 94,
+      "gain": 0.012642986152919929,
+      "paired_se": 0.008700781348055516,
+      "weak": false
+    },
+    "streak": 0,
+    "incumbent_after_round": "gen-02/member-1"
+  },
+  {
+    "round": 3,
+    "challenger": "tfidf_style_qwen_pairdiff",
+    "accuracy": 0.7344972907886815,
+    "paired": {
+      "fixed": 184,
+      "lost": 163,
+      "gain": 0.012642986152919929,
+      "paired_se": 0.011213977130117018,
+      "weak": false
+    },
+    "streak": 0,
+    "incumbent_after_round": "gen-03/member-1"
+  },
+  {
+    "round": 4,
+    "challenger": "tfidf_style_qwen_pairdiff_v2",
+    "accuracy": 0.7423239012642986,
+    "paired": {
+      "fixed": 56,
+      "lost": 43,
+      "gain": 0.007826610475617099,
+      "paired_se": 0.0059890157072442,
+      "weak": false
+    },
+    "streak": 0,
+    "incumbent_after_round": "gen-04/member-0"
+  },
+  {
+    "round": 5,
+    "challenger": "tfidf_style_qwen_rel_v2",
+    "accuracy": 0.7453341360626129,
+    "paired": {
+      "fixed": 11,
+      "lost": 6,
+      "gain": 0.0030102347983142685,
+      "paired_se": 0.0024819513311257384,
+      "weak": false
+    },
+    "streak": 0,
+    "incumbent_after_round": "gen-05/member-1"
+  },
+  {
+    "round": 6,
+    "challenger": "tfidf_style_qwen_pairdiff_v4",
+    "accuracy": 0.7453341360626129,
+    "paired": {
+      "fixed": 0,
+      "lost": 0,
+      "gain": 0.0,
+      "paired_se": 0.0,
+      "weak": true
+    },
+    "streak": 1,
+    "incumbent_after_round": "gen-05/member-1"
+  },
+  {
+    "round": 7,
+    "challenger": "tfidf_style_qwen_rel_v2",
+    "accuracy": 0.7453341360626129,
+    "paired": {
+      "fixed": 0,
+      "lost": 0,
+      "gain": 0.0,
+      "paired_se": 0.0,
+      "weak": true
+    },
+    "streak": 2,
+    "incumbent_after_round": "gen-05/member-1"
+  }
+]

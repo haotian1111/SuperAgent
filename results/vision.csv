@@ -1,0 +1,9 @@
+name,fit_rows,correct,validation_rows
+cnn-32,7200,589,800
+cnn-64,7200,619,800
+cnn-96,7200,619,800
+agent-4,7200,658,800
+agent-5,7200,682,800
+agent-6,7200,725,800
+agent-7,7200,723,800
+agent-8,7200,721,800
