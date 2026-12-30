@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354" role="img" aria-labelledby="title desc">
+  <title id="title">Headline prediction on 1,661 held-out training examples</title>
+  <desc id="desc">Accuracy peaked at 74.53% in round 5. Two more rounds changed no correctness outcomes, so the search stopped after round 7.</desc>
+  <!-- Source: results/trace.json. Vertical scale: 40 px per percentage point. -->
+  <defs>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#14ae94" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#14ae94" stop-opacity=".02"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="352" rx="16" fill="#f7fafc" stroke="#d8e2ea" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#14273e">
+    <text x="38" y="49" font-size="28" font-weight="bold">Headline search</text>
+    <text x="958" y="49" text-anchor="end" font-size="21" fill="#455c74">Inner holdout accuracy · 1,661 pairs</text>
+    <path d="M106 95H928 M106 135H928 M106 175H928 M106 215H928 M106 255H928 M106 295H928" stroke="#d5e0e9" stroke-width="1.5"/>
+    <g font-size="18" text-anchor="end" fill="#455c74">
+      <text x="80" y="101">75%</text>
+      <text x="80" y="141">74%</text>
+      <text x="80" y="181">73%</text>
+      <text x="80" y="221">72%</text>
+      <text x="80" y="261">71%</text>
+      <text x="80" y="301">70%</text>
+    </g>
+    <path d="M106 258.15 L243 207.58 L380 157.01 L517 125.7 L654 113.66 L791 113.66 L928 113.66 V295H106Z" fill="url(#area)"/>
+    <path d="M106 258.15 L243 207.58 L380 157.01 L517 125.7 L654 113.66" fill="none" stroke="#037865" stroke-linejoin="round" stroke-width="5"/>
+    <path d="M654 113.66 H928" fill="none" stroke="#526580" stroke-dasharray="9 6" stroke-width="4"/>
+    <g fill="#037865" stroke="white" stroke-width="3">
+      <circle cx="106" cy="258.15" r="7"/>
+      <circle cx="243" cy="207.58" r="7"/>
+      <circle cx="380" cy="157.01" r="7"/>
+      <circle cx="517" cy="125.7" r="7"/>
+      <circle cx="654" cy="113.66" r="10"/>
+      <circle cx="791" cy="113.66" r="7" fill="#526580"/>
+      <circle cx="928" cy="113.66" r="7" fill="#526580"/>
+    </g>
+    <g text-anchor="middle" font-size="19" font-weight="bold" fill="#006c5a">
+      <text x="119" y="232">70.92%</text>
+      <text x="243" y="188">72.19%</text>
+      <text x="380" y="137">73.45%</text>
+      <text x="517" y="106">74.23%</text>
+      <text x="654" y="94">74.53%</text>
+      <text x="654" y="160">Winner</text>
+      <text x="791" y="160" fill="#455c74">No gain</text>
+      <text x="928" y="160" fill="#455c74">No gain</text>
+      <text x="928" y="92" fill="#14273e">Stop</text>
+    </g>
+    <g text-anchor="middle" font-size="19" fill="#455c74">
+      <text x="106" y="330">Round 1</text>
+      <text x="243" y="330">Round 2</text>
+      <text x="380" y="330">Round 3</text>
+      <text x="517" y="330">Round 4</text>
+      <text x="654" y="330">Round 5</text>
+      <text x="791" y="330">Round 6</text>
+      <text x="928" y="330">Round 7</text>
+    </g>
+  </g>
+</svg>

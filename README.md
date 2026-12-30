@@ -2,11 +2,15 @@
 
 **When should a machine learning agent stop experimenting?**
 
-SuperAgent proposes small families of classifiers, tests them on the same held-out rows, and uses the differences in their mistakes to decide whether to keep searching. It refits the winner on the full training set and checks the predictions in a fresh Python process.
+SuperAgent asks an LLM to propose up to three classifiers per round. It counts which mistakes the new models fix and which they introduce on the same held-out examples. Those counts guide the decision to keep searching or refit the winner.
 
 [中文说明](docs/zh.md) · [Research report (PDF)](docs/report.pdf) · [Experiment details](docs/experiments.md) · [Run your own task](docs/running.md)
 
-Across two classification tasks and three seeds per task, the paired stopping rule used **30 planner calls instead of 72**. Compared with continuing the same searches to round 12, attributed model cost fell **56.27%** and mean validation accuracy changed by **−0.11 percentage points**.
+![Across three seeds per task, SuperAgent stopped at round 7 for headlines and round 3 for coupons. Compared with 12 rounds, planner calls fell from 72 to 30, attributed model cost fell 56.27%, and mean validation accuracy fell 0.11 percentage points.](docs/figures/stopping.svg)
+
+Each row shows one run. All three headline searches stopped at round 7, and all three coupon searches stopped at round 3. Compared with [continuing each search to round 12](results/paired.csv), early stopping cut attributed model cost by **56.27%** and reduced mean validation accuracy by **0.11 percentage points**.
+
+**My role · Haotian Wang** — I led the technical work on this AIAA3102 team project. I designed and implemented the [search controller](superagent/search.py) and [paired stopping rule](superagent/policy.py), ran the [comparisons and ablations](docs/experiments.md), and built the [image search pipeline](vision/raw_route.py).
 
 ## Try it offline
 
@@ -26,7 +30,16 @@ python -m unittest discover -s tests -v
 
 The demo uses a scripted planner to compare two decision trees. It repeats the family to trigger two weak challenges. Look in `runs/demo/prefix.json` for the stopping decision and `runs/demo/controller.json` for the refit score. Use a new output directory for each run, or omit `--out` to use temporary storage.
 
-## How a search works
+## Why stop at round 7?
+
+![In a headline search, inner holdout accuracy rose from 70.92% to 74.53% by round 5 and stayed there for two more rounds.](docs/figures/headlines.svg)
+
+In [this headline run](results/trace.json), round 5 fixed 11 mistakes and introduced 6 across 1,661 examples. The gain of **0.30 percentage points** exceeded one paired standard error (0.25 points), so the agent kept searching. Rounds 6 and 7 changed no correctness outcomes. The agent stopped, refit the round 5 winner on all 8,301 training pairs and checked its predictions in fresh Python processes.
+
+The [rule](superagent/policy.py) counts a round as weak when the gain is both below 0.5 percentage points and no greater than one paired standard error. Two consecutive weak rounds end the search.
+
+<details>
+<summary>See the search loop and model checks</summary>
 
 ```mermaid
 flowchart TD
@@ -40,7 +53,9 @@ flowchart TD
     G --> H[Reload twice and compare predictions]
 ```
 
-The [controller](superagent/search.py) handles execution and selection. The [stopping rule](superagent/policy.py) uses paired outcomes. A separate [image route](vision/raw_route.py) starts with CNN baselines and stops after two unsuccessful challenges.
+The [controller](superagent/search.py) handles execution and selection. A separate [image route](vision/raw_route.py) starts with CNN baselines and stops after two unsuccessful challenges.
+
+</details>
 
 ## Results
 
@@ -60,10 +75,10 @@ After the system was frozen, it received a five-way image generator attribution 
 
 ## What you can reproduce
 
-This public edition includes the original decision rule, an adapted search loop, image training code, selected model definitions, and aggregate evidence. The December 3 [team report](docs/report.pdf) precedes the December 10 image task. The [seven-round trace](results/trace.json) records a real search separately from the demo.
+This public edition includes the original decision rule, an adapted search loop, image training code, selected model definitions, and aggregate evidence. The December 3 [team report](docs/report.pdf) precedes the December 10 image task. The offline demo uses synthetic data and a scripted planner.
 
 The original experiments used DeepSeek through a course gateway and a local Qwen3-8B feature store. The portable edition substitutes a local planner interface and omits private datasets, trained weights, billing ledgers, and credentials. Exact retraining of the course results requires those resources. **Live proposals execute Python code.** Read the [execution precautions](docs/running.md) before using live mode.
 
 ## Credits
 
-A team course project for AIAA3102. [AIDE](https://arxiv.org/abs/2502.13138) informed the search loop and the serial baseline. The course MLZero adapter provided streaming and usage accounting in the original runs. Codex assisted with design, implementation, diagnostics, evaluation and writing. DeepSeek generated the evaluated candidate programs. See the [attribution notes](references/README.md).
+[AIDE](https://arxiv.org/abs/2502.13138) informed the search loop and the serial baseline. The course MLZero adapter provided streaming and usage accounting in the original runs. Codex assisted with design, implementation, diagnostics, evaluation and writing. DeepSeek generated the evaluated candidate programs. See the [attribution notes](references/README.md).

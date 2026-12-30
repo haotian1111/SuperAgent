@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-labelledby="title desc">
+  <title id="title">Paired stopping saved 42 of 72 planner calls</title>
+  <desc id="desc">Each row is one seed and each column is one round. All three headline runs stopped after seven rounds and all three coupon runs after three. The comparison continues each search to twelve rounds.</desc>
+  <!-- Source: results/paired.csv, paired and full arms. One tile per planner call. -->
+  <rect width="1000" height="404" rx="18" fill="#101c30"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3f8ff">
+    <text x="40" y="55" font-size="32" font-weight="bold">42 of 72 planner calls saved</text>
+    <g font-size="20">
+      <rect x="684" y="39" width="26" height="14" rx="4" fill="#57e1c2"/>
+      <text x="722" y="53">Used</text>
+      <rect x="824" y="39" width="26" height="14" rx="4" fill="#1a2a41" stroke="#7085a1" stroke-width="1.5"/>
+      <text x="862" y="53">Skipped</text>
+    </g>
+    <g font-size="17" fill="#b0c4dd">
+      <text x="40" y="99">3 seeds per task</text>
+      <text text-anchor="middle" y="99" x="278">1</text>
+      <text text-anchor="middle" y="99" x="338">2</text>
+      <text text-anchor="middle" y="99" x="398">3</text>
+      <text text-anchor="middle" y="99" x="458">4</text>
+      <text text-anchor="middle" y="99" x="518">5</text>
+      <text text-anchor="middle" y="99" x="578">6</text>
+      <text text-anchor="middle" y="99" x="638">7</text>
+      <text text-anchor="middle" y="99" x="698">8</text>
+      <text text-anchor="middle" y="99" x="758">9</text>
+      <text text-anchor="middle" y="99" x="818">10</text>
+      <text text-anchor="middle" y="99" x="878">11</text>
+      <text text-anchor="middle" y="99" x="938">12</text>
+    </g>
+  <g transform="translate(0 118)">
+    <text x="40" y="24" font-size="24" font-weight="bold">Headlines</text>
+    <text x="40" y="49" font-size="18" fill="#b0c4dd">7 rounds per run</text>
+    <g fill="#57e1c2">
+      <rect x="252" y="0" width="52" height="14" rx="4"/>
+      <rect x="312" y="0" width="52" height="14" rx="4"/>
+      <rect x="372" y="0" width="52" height="14" rx="4"/>
+      <rect x="432" y="0" width="52" height="14" rx="4"/>
+      <rect x="492" y="0" width="52" height="14" rx="4"/>
+      <rect x="552" y="0" width="52" height="14" rx="4"/>
+      <rect x="612" y="0" width="52" height="14" rx="4"/>
+      <rect x="252" y="20" width="52" height="14" rx="4"/>
+      <rect x="312" y="20" width="52" height="14" rx="4"/>
+      <rect x="372" y="20" width="52" height="14" rx="4"/>
+      <rect x="432" y="20" width="52" height="14" rx="4"/>
+      <rect x="492" y="20" width="52" height="14" rx="4"/>
+      <rect x="552" y="20" width="52" height="14" rx="4"/>
+      <rect x="612" y="20" width="52" height="14" rx="4"/>
+      <rect x="252" y="40" width="52" height="14" rx="4"/>
+      <rect x="312" y="40" width="52" height="14" rx="4"/>
+      <rect x="372" y="40" width="52" height="14" rx="4"/>
+      <rect x="432" y="40" width="52" height="14" rx="4"/>
+      <rect x="492" y="40" width="52" height="14" rx="4"/>
+      <rect x="552" y="40" width="52" height="14" rx="4"/>
+      <rect x="612" y="40" width="52" height="14" rx="4"/>
+    </g>
+    <g fill="#1a2a41" stroke="#526681" stroke-width="1.5">
+      <rect x="673" y="1" width="50" height="12" rx="3"/>
+      <rect x="733" y="1" width="50" height="12" rx="3"/>
+      <rect x="793" y="1" width="50" height="12" rx="3"/>
+      <rect x="853" y="1" width="50" height="12" rx="3"/>
+      <rect x="913" y="1" width="50" height="12" rx="3"/>
+      <rect x="673" y="21" width="50" height="12" rx="3"/>
+      <rect x="733" y="21" width="50" height="12" rx="3"/>
+      <rect x="793" y="21" width="50" height="12" rx="3"/>
+      <rect x="853" y="21" width="50" height="12" rx="3"/>
+      <rect x="913" y="21" width="50" height="12" rx="3"/>
+      <rect x="673" y="41" width="50" height="12" rx="3"/>
+      <rect x="733" y="41" width="50" height="12" rx="3"/>
+      <rect x="793" y="41" width="50" height="12" rx="3"/>
+      <rect x="853" y="41" width="50" height="12" rx="3"/>
+      <rect x="913" y="41" width="50" height="12" rx="3"/>
+    </g>
+  </g>
+  <g transform="translate(0 201)">
+    <text x="40" y="24" font-size="24" font-weight="bold">Coupons</text>
+    <text x="40" y="49" font-size="18" fill="#b0c4dd">3 rounds per run</text>
+    <g fill="#57e1c2">
+      <rect x="252" y="0" width="52" height="14" rx="4"/>
+      <rect x="312" y="0" width="52" height="14" rx="4"/>
+      <rect x="372" y="0" width="52" height="14" rx="4"/>
+      <rect x="252" y="20" width="52" height="14" rx="4"/>
+      <rect x="312" y="20" width="52" height="14" rx="4"/>
+      <rect x="372" y="20" width="52" height="14" rx="4"/>
+      <rect x="252" y="40" width="52" height="14" rx="4"/>
+      <rect x="312" y="40" width="52" height="14" rx="4"/>
+      <rect x="372" y="40" width="52" height="14" rx="4"/>
+    </g>
+    <g fill="#1a2a41" stroke="#526681" stroke-width="1.5">
+      <rect x="433" y="1" width="50" height="12" rx="3"/>
+      <rect x="493" y="1" width="50" height="12" rx="3"/>
+      <rect x="553" y="1" width="50" height="12" rx="3"/>
+      <rect x="613" y="1" width="50" height="12" rx="3"/>
+      <rect x="673" y="1" width="50" height="12" rx="3"/>
+      <rect x="733" y="1" width="50" height="12" rx="3"/>
+      <rect x="793" y="1" width="50" height="12" rx="3"/>
+      <rect x="853" y="1" width="50" height="12" rx="3"/>
+      <rect x="913" y="1" width="50" height="12" rx="3"/>
+      <rect x="433" y="21" width="50" height="12" rx="3"/>
+      <rect x="493" y="21" width="50" height="12" rx="3"/>
+      <rect x="553" y="21" width="50" height="12" rx="3"/>
+      <rect x="613" y="21" width="50" height="12" rx="3"/>
+      <rect x="673" y="21" width="50" height="12" rx="3"/>
+      <rect x="733" y="21" width="50" height="12" rx="3"/>
+      <rect x="793" y="21" width="50" height="12" rx="3"/>
+      <rect x="853" y="21" width="50" height="12" rx="3"/>
+      <rect x="913" y="21" width="50" height="12" rx="3"/>
+      <rect x="433" y="41" width="50" height="12" rx="3"/>
+      <rect x="493" y="41" width="50" height="12" rx="3"/>
+      <rect x="553" y="41" width="50" height="12" rx="3"/>
+      <rect x="613" y="41" width="50" height="12" rx="3"/>
+      <rect x="673" y="41" width="50" height="12" rx="3"/>
+      <rect x="733" y="41" width="50" height="12" rx="3"/>
+      <rect x="793" y="41" width="50" height="12" rx="3"/>
+      <rect x="853" y="41" width="50" height="12" rx="3"/>
+      <rect x="913" y="41" width="50" height="12" rx="3"/>
+    </g>
+  </g>
+    <path d="M40 283H960" stroke="#394963" stroke-width="1.5"/>
+    <g font-size="39" font-weight="bold">
+      <text x="40" y="339">72 → 30</text>
+      <text x="356" y="339" fill="#57e1c2">−56.27%</text>
+      <text x="670" y="339">−0.11 pp</text>
+    </g>
+    <g font-size="21" fill="#bfd0e5">
+      <text x="40" y="374">Total planner calls</text>
+      <text x="356" y="374">Total model cost</text>
+      <text x="670" y="374">Mean validation accuracy</text>
+    </g>
+  </g>
+</svg>
